@@ -154,6 +154,8 @@ A smaller portion falls under Average, indicating areas for intervention
 
 = <a href="https://github.com/martins631/II-Student-Performance-Data-Analysis/blob/main/II%20Student%20Performance%20Data%20Analysis%20IMG.png">Dashboard</a>
 
+<img width="1819" height="992" alt="II Student Performance Data Analysis IMG" src="https://github.com/user-attachments/assets/eb1d1a9e-dcfc-49fc-a518-3835221d4126" />
+
 ## 💡 Recommendations
 
 Encourage extracurricular participation to improve attendance
